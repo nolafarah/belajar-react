@@ -1,17 +1,17 @@
 [
     {
         "title": "Tutorial ReactJS",
-        "tags": ["ReactJS", "Frontend"],
+        "tags": ["react", "frontend"],
         "date": "2025-11-28"
     },
     {
         "title": "Tutorial NestJS",
-        "tags": ["NestJS", "Backend"],
+        "tags": ["nest", "framework"],
         "date": "2025-11-29"
     },
     {
         "title": "Tutorial Golang",
-        "tags": ["Golang", "Backend"],
+        "tags": ["golang", "backend"],
         "date": "2025-11-30"
     }
 ]
