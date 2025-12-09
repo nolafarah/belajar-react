@@ -1,17 +1,20 @@
 [
     {
-        "title": "Tutorial ReactJS",
+        "title": "Tutorial Belajar React JS",
         "tags": ["react", "frontend"],
-        "date": "2025-11-28"
+        "date": "2025-11-28",
+        "isNew": false
     },
     {
-        "title": "Tutorial NestJS",
-        "tags": ["nest", "framework"],
-        "date": "2025-11-29"
+        "title": "Tutorial Belajar Nest JS",
+        "tags": ["nest", "backend"],
+        "date": "2025-11-29",
+        "isNew": true
     },
     {
         "title": "Tutorial Golang",
         "tags": ["golang", "backend"],
-        "date": "2025-11-30"
+        "date": "2025-11-30",
+        "isNew": true
     }
 ]
